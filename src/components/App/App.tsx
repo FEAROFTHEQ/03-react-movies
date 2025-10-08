@@ -22,7 +22,6 @@ export default function App() {
       setIsLoading(true);
       setIsGrid(false);
       const results = await fetchMovies(query);
-      console.log(results);
       if (results.length === 0) {
         toast.error("No movies found for your request.", {
           position: "top-left",
